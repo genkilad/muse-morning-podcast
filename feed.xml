@@ -12,6 +12,15 @@
 <itunes:type>episodic</itunes:type>
 <atom:link href="https://genkilad.github.io/muse-morning-podcast/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Morning bundle - 1 December 2026</title>
+<description>Weather, the Daily Stoic ("Close Every Day Like the Final Deploy"), Oura and Apple Health trend, crypto card, CoreWeave company spotlight, AI-infra card, AI credit CDS spreads, deeper trend check with the daily social read, 22V research, precious metals, commodities, macro, world and AI news, and the day's trading reminders for Tuesday 1 December 2026. Prices in USD with their original timestamps; not trade instructions.</description>
+<pubDate>Tue, 1 Dec 2026 05:40:00 +0900</pubDate>
+<guid isPermaLink="false">muse-morning-podcast-morning-2026-12-01</guid>
+<enclosure url="https://genkilad.github.io/muse-morning-podcast/morning-2026-12-01.mp3" length="18133853" type="audio/mpeg"/>
+<itunes:duration>2590</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning bundle - 30 November 2026</title>
 <description>Weather, the Daily Stoic ("Run With the Scheduler"), Oura and Apple Health trend, crypto card, AI credit CDS spreads, deeper trend check with the daily social read, 22V research, precious metals, commodities, macro, world and AI news, trading rules summary, and the day's trading reminders for Monday 30 November 2026. Prices in USD with their original timestamps; not trade instructions.</description>
 <pubDate>Mon, 30 Nov 2026 05:32:55 +0900</pubDate>
