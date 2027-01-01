@@ -12,6 +12,15 @@
 <itunes:type>episodic</itunes:type>
 <atom:link href="https://genkilad.github.io/muse-morning-podcast/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Morning bundle - 2 January 2027</title>
+<description>Weather, the Daily Stoic ("Install the Operating System, Do Not Rent It"), Oura and Apple Health trend, crypto card, Circle and Coinbase company spotlight, AI-infra card, ARK daily trades, daily GPU pricing (Ornn OCPI), AI credit CDS spreads, deeper trend check with the daily social read, 22V research, Galaxy research, AI political sentiment check, precious metals, commodities, macro, world and AI news, trading rules summary, and the day's trading reminders for Saturday 2 January 2027. Prices in USD with their original timestamps.</description>
+<pubDate>Sat, 02 Jan 2027 04:48:00 +0900</pubDate>
+<guid isPermaLink="false">muse-morning-podcast-morning-2027-01-02</guid>
+<enclosure url="https://genkilad.github.io/muse-morning-podcast/morning-2027-01-02.mp3" length="20411919" type="audio/mpeg"/>
+<itunes:duration>2915</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning bundle - 1 January 2027</title>
 <description>Weather, the Daily Stoic ("Sort the Stack: What You Actually Have Root Access To"), Oura and Apple Health trend, crypto card, AI-infra card, ARK daily trades, daily GPU pricing (Ornn OCPI), AI credit CDS spreads, deeper trend check with the daily social read, 22V research, Galaxy research, AI political sentiment check, precious metals, commodities, macro, world and AI news, and the day's trading reminders for Friday 1 January 2027. Prices in USD with their original timestamps.</description>
 <pubDate>Fri, 01 Jan 2027 04:45:29 +0900</pubDate>
